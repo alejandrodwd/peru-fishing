@@ -1,8 +1,8 @@
 # Spatiotemporal Patterns of Industrial Fishing Pressure Near Peru's EEZ Boundary
  
-Who fishes along the edge of Peru's Exclusive Economic Zone (EEZ), with what gear, and when? This project takes one patch of ocean that straddles the boundary and compares both sides of the line across 2024, using satellite-tracked (AIS) fishing activity from Global Fishing Watch.
+Who fishes along the edge of Peru's Exclusive Economic Zone (EEZ), with what gear, and when? This project looks at one patch of ocean split by the boundary and compares both sides of the line across 2024 using satellite-tracked (AIS) fishing activity from Global Fishing Watch.
  
-**In short:** about 98% of the fishing hours detected in the study area fall *outside* the EEZ. Almost all of those come from Chinese-flagged vessels, mostly squid jiggers, concentrated in two short seasons.
+**In short:** about 98% of the fishing hours detected in the study area fall (narrowly) *outside* the EEZ. Almost all of those come from Chinese-flagged vessels, mostly squid jiggers, concentrated in two short seasons.
  
 <p align="center">
   <img src="outputs/maps/yearly_heatmap.png" width="650" alt="Heatmap of 2024 fishing activity. Activity is intense southwest of the EEZ boundary and sparse inside it.">
@@ -26,7 +26,7 @@ Who fishes along the edge of Peru's Exclusive Economic Zone (EEZ), with what gea
   <img src="outputs/maps/area_of_study.png" width="850" alt="Study area shown on a world map and on a map of the Peruvian coast">
 </p>
  
-The box covers 14.3–18.5°S and 76–80.7°W. It was chosen because it holds water on both sides of the boundary and shows activity on both sides for most of the year. Slightly more than half of it (~57%) lies inside the EEZ, so the contrast above is not caused by the box favouring the high seas. Per unit of area, detected activity outside is roughly 50 times higher.
+The box covers 14.3–18.5°S and 76–80.7°W. I chose it because it holds water on both sides of the boundary and shows activity on both sides for most of the year. Slightly more than half of it (~57%) lies inside the EEZ, so the contrast above is not caused by the box favouring the high seas. Per unit area, detected activity outside is roughly 50 times higher.
  
 ## Findings
  
